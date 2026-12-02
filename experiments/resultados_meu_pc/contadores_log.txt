@@ -1,0 +1,1 @@
+Relogio: QueryPerformanceCounter; intervalo vazio medio ns=30.865; menor positivo ns=100; ponteiro bytes=4; contadores=1

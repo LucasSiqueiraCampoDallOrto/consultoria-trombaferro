@@ -1,0 +1,33 @@
+E A
+A 0
+A 1
+A 2
+C 0 75
+C 1 70
+C 2 75
+C 3 75
+R 0
+R 1
+R 2
+R 3
+R 4
+T Vilarejo Floresta 4
+T Floresta Caverna 3
+T Vilarejo Caverna 9
+T Caverna Pico 2
+BP 75 cliente_1 0 cliente_2 2 cliente_3 3
+BF 70 80 cliente_1 1 70 cliente_2 0 75 cliente_3 2 75 cliente_4 3 75
+CC Vilarejo Pico SIM
+CC Vilarejo IlhaPerdida NAO
+F 1
+F 2
+F 3
+Z 2
+atendimento_1 0 9 atendimento_2 1 5
+D Blibblon 75
+BP 75 cliente_1 0 cliente_2 2
+BF 70 80 cliente_1 1 70 cliente_2 0 75 cliente_3 2 75
+E H
+BF 0 200 cliente_1 1 70 cliente_2 0 75 cliente_3 2 75
+Z 1
+atendimento_1 2 5
